@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Student information</title>
+<style>body{font:1rem system-ui;margin:2rem auto;padding:0 1rem;max-width:32rem;background:#fff9f1;color:#22180e}form{display:grid;gap:1rem}label{display:grid;gap:.3rem}input,select,button{font:inherit;padding:.55rem}</style>
+<h1>Student information</h1>
+<form method="post" action="/submit-data">
+<label>First name<input name="firstName" required></label><label>Last name<input name="lastName" required></label>
+<label>Email<input type="email" name="email" required></label><label>Age<input type="number" min="18" name="myAge" required></label>
+<label>Gender<select name="gender"><option>Female</option><option>Male</option><option>Other</option></select></label>
+<label>Qualifications<select multiple name="Qual"><option>GCSE</option><option>A-level</option><option>HNC</option><option>B.Sc</option><option>Master Degree</option></select></label>
+<button>Submit student</button>
+</form></html>

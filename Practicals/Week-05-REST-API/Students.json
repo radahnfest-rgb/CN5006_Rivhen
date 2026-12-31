@@ -1,0 +1,5 @@
+{
+  "Student1": { "id": 1, "name": "Jonhthon", "Age": "33", "Qualification": "BSC", "Email": "std123@gm.com" },
+  "Student2": { "id": 2, "name": "David", "Age": "23", "Qualification": "HNC", "Email": "Abc@gm.com" },
+  "Student3": { "id": 3, "name": "Emily", "Age": "25", "Qualification": "A-level", "Email": "email@gm.com" }
+}

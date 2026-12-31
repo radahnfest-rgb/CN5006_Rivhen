@@ -1,0 +1,171 @@
+{
+  "info": {
+    "name": "CN5006 REST Lab · Rivhen Thapa",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "rest",
+      "value": "http://127.0.0.1:5405"
+    }
+  ],
+  "item": [
+    {
+      "name": "Welcome",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/"
+      }
+    },
+    {
+      "name": "About",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/about"
+      }
+    },
+    {
+      "name": "Route parameters",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/users/304/books/76"
+      }
+    },
+    {
+      "name": "Students",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/GetStudents"
+      }
+    },
+    {
+      "name": "Student 2",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/GetStudent/2"
+      }
+    },
+    {
+      "name": "Missing student",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/GetStudent/4"
+      }
+    },
+    {
+      "name": "Student form",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/studentinfo"
+      }
+    },
+    {
+      "name": "Person form",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/Showform"
+      }
+    },
+    {
+      "name": "Form response",
+      "request": {
+        "method": "POST",
+        "url": "{{rest}}/submit-data",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"firstName\": \"Samira\",\n  \"lastName\": \"Roy\",\n  \"email\": \"samira@example.com\",\n  \"myAge\": 21,\n  \"gender\": \"Female\",\n  \"Qual\": [\n    \"HNC\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Create",
+      "request": {
+        "method": "POST",
+        "url": "{{rest}}/insertOne",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Nina Ray\",\n  \"age\": 32,\n  \"gender\": \"Female\",\n  \"salary\": 4800,\n  \"city\": \"York\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Create a batch",
+      "request": {
+        "method": "POST",
+        "url": "{{rest}}/insertMany",
+        "body": {
+          "mode": "raw",
+          "raw": "[\n  {\n    \"name\": \"Rohan\",\n    \"age\": 28,\n    \"gender\": \"Male\",\n    \"salary\": 4200,\n    \"city\": \"York\"\n  },\n  {\n    \"name\": \"Jia\",\n    \"age\": 37,\n    \"gender\": \"Female\",\n    \"salary\": 4180,\n    \"city\": \"Bath\"\n  }\n]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "List people",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/persons"
+      }
+    },
+    {
+      "name": "Female records aged 30 or older",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/findFemalesOver30"
+      }
+    },
+    {
+      "name": "Count documents",
+      "request": {
+        "method": "GET",
+        "url": "{{rest}}/countDocuments"
+      }
+    },
+    {
+      "name": "Update York salaries",
+      "request": {
+        "method": "PUT",
+        "url": "{{rest}}/updateManyPersons",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"filter\": {\n    \"city\": \"York\"\n  },\n  \"update\": {\n    \"salary\": 5300\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Delete practice record",
+      "request": {
+        "method": "DELETE",
+        "url": "{{rest}}/deleteManyPersons",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"filter\": {\n    \"name\": \"Rohan\",\n    \"city\": \"York\"\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
